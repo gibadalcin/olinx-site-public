@@ -1,42 +1,18 @@
-# Olinx Site
+# Portfólio Profissional
 
-Apresentação pública do **Olinx Site**, presença institucional da **Olinx Digital** desenvolvida com Next.js, React e TypeScript.
+Apresentação pública do **Portfólio Profissional**, presença profissional de **Gilberto Dalcin** desenvolvida com Next.js, React e TypeScript.
 
 O projeto combina identidade editorial, conteúdo bilíngue, responsividade, acessibilidade, SEO técnico e uma arquitetura modular preparada para evolução.
 
-<p align="right">
-  <a href="https://www.olinx.com.br" target="_blank">
-    <img src="home-hero.webp" alt="Acessar Olinx Site em produção">
-  </a>
-</p>
+
 
 > Este repositório apresenta publicamente o projeto e suas principais decisões de produto e engenharia. O código-fonte principal permanece em um repositório privado.
 
 ---
 
-## Interface atual
+## Interface
 
-<table>
-  <tr>
-    <td width="33%"><img src="about-hero.webp" alt="Experiência editorial da página Sobre"></td>
-    <td width="33%"><img src="services-hero.webp" alt="Experiência editorial da página Serviços"></td>
-    <td width="33%"><img src="projects-hero.webp" alt="Experiência da página de Projetos"></td>
-  </tr>
-</table>
-
----
-
-<table>
-  <tr>
-    <td width="33%"><img src="contact-hero.webp" alt="Experiência editorial da página de Contato"></td>
-    <td width="33%"><img src="policy.webp" alt="Experiência editorial da página de Privacidade"></td>
-    <td width="33%"><img src="error.webp" alt="Experiência da página de Erros"></td>
-  </tr>
-</table>
-
-A identidade atual privilegia fundos claros, azul institucional, acentos em laranja, fotografia editorial, tipografia forte e áreas generosas de respiro. A navegação pública usa scroll natural e adapta a composição para desktop, tablet e mobile.
-
----
+A apresentação visual está em atualização para refletir a nova identidade autoral.
 
 ## Stack principal
 
@@ -55,7 +31,7 @@ A identidade atual privilegia fundos claros, azul institucional, acentos em lara
 
 ## Visão geral
 
-O **Olinx Site** foi desenvolvido como uma presença institucional bilíngue para apresentar a marca, explicar como a Olinx atua, mostrar projetos e oferecer canais diretos de contato.
+O **Portfólio Profissional** foi desenvolvido como uma presença institucional bilíngue para apresentar a trajetória profissional, explicar a atuação de Gilberto Dalcin, mostrar projetos e oferecer canais diretos de contato.
 
 A implementação atual concentra-se em uma experiência pública clara e acessível, com conteúdo separado da camada visual e componentes compartilhados entre as páginas.
 
@@ -148,9 +124,6 @@ A suíte cobre conteúdo, componentes de marketing, internacionalização, SEO, 
 
 ---
 
-## Projeto em produção
+## Autoria
 
-**Olinx Digital**  
-https://www.olinx.com.br
-
-Contato e demais informações institucionais estão disponíveis diretamente no site.
+Desenvolvido por **Gilberto Dalcin**. O endereço público está em transição.
