@@ -69,7 +69,7 @@ A implementação atual concentra-se em uma experiência pública clara e acess�
 - **Privacidade / Privacy**
 - **404 e estados de erro personalizados**
 
-O projeto também mantém rotas reservadas para uma futura área de plataforma. Elas são placeholders intencionais, não representam módulos operacionais e não são indexadas.
+O projeto também mantém rotas reservadas para uma futura área de plataforma. Elas são placeholders intencionais, não representam módulos operacionais, não possuem autenticação ou persistência e usam diretivas de não indexação. O contato ocorre por canais externos.
 
 ---
 
